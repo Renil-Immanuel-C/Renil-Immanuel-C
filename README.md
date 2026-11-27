@@ -1,6 +1,6 @@
 # Hi, I'm Renil 👋
 
-Computer Science Engineering Student | AI & Cybersecurity Enthusiast
+Computer Science Engineering Student | AI Enthusiast
 
 Building AI, IoT and Full-Stack Applications while exploring Machine Learning and Cyber Security.
 
